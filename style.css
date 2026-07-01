@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: #4d5563;
+    padding: 30px;
+}
+
+.receipt{
+    width:800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solic #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header img{
+    width: 180px;
+}
+
+.title{
+    text-align: right;
+}
+
+.info-box{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solic #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.info-box h4{
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.amount-box{
+    background: #eef3fb;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.amount-box h2{
+    margin-top: 10px;
+}
+
+.section{
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.section h3{
+    background: #082c6c;
+    color: white;
+    padding: 12px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 10px;
+}
+
+.label{
+    color: #7a7a7a;
+}
+
+.value{
+    color: #222;
+    font-weight: bold;
+}
+
+.token-box{
+    background: #fff4c4;
+    border: 1px solid orange;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.footer{
+    background: #1d2633;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
