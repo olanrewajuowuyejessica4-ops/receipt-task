@@ -101,3 +101,53 @@ body{
     padding: 20px;
     font-size: 14px;
 }
+
+@medi:a (max-width: 768px) {
+
+.receipt{
+    width: 100%;
+    padding: 20px
+}
+
+.header{
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+.title{
+    text-align: center;
+}
+
+.info-box{
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row{
+    flex-direction: column;
+    gap: 5px;
+}
+
+.row span:last-child{
+    font-weight: bold;
+}
+
+.amount-box h2{
+    font-size: 32px;
+}
+
+.token-box h2{
+    font-size: 24px;
+    word-break: break-word;
+}
+
+.header img{
+    width: 150px;
+}
+
+.footer{
+    font-size: 12px;
+    padding: 15px;
+}
+}
