@@ -20,7 +20,7 @@ body{
 .header{
     display: flex;
     justify-content: space-between;
-    border: 1px solic #ccc;
+    border: 1px solid #ccc;
     border-radius: 10px;
     margin-bottom: 20px;
 }
@@ -36,7 +36,7 @@ body{
 .info-box{
     display: flex;
     justify-content: space-between;
-    border: 1px solic #ccc;
+    border: 1px solid #ccc;
     border-radius: 10px;
     padding: 20px;
     margin: 20px 0;
