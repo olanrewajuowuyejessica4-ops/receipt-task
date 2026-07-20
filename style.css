@@ -11,7 +11,8 @@ body{
 }
 
 .receipt{
-    width:800px;
+    max-width:900px;
+    width: 100%;
     margin: auto;
     background: white;
     padding: 30px;
@@ -20,13 +21,14 @@ body{
 .header{
     display: flex;
     justify-content: space-between;
-    border: 1px solid #ccc;
-    border-radius: 10px;
-    margin-bottom: 20px;
+    align-items: center;
+    border-radius: 18px;
+    margin-bottom: 30px;
 }
 
 .header img{
     width: 180px;
+    height: auto;
 }
 
 .title{
@@ -37,61 +39,90 @@ body{
     display: flex;
     justify-content: space-between;
     border: 1px solid #ccc;
-    border-radius: 10px;
+    border-radius: 18px;
     padding: 20px;
     margin: 20px 0;
 }
 
-.info-box h4{
+.transaction-label{
     color: gray;
     margin-bottom: 5px;
 }
 
+.transaction-value{
+    color: #222;
+    font-weight: 600;
+}
+
 .amount-box{
     background: #eef3fb;
+    border: 1px solid #d9e4f2;
     text-align: center;
     padding: 25px;
-    border-radius: 10px;
+    border-radius: 18px;
     margin-bottom: 20px;
 }
 
-.amount-box h2{
-    margin-top: 10px;
+.amount-value{
+    margin-top: 18px;
+    font-size: 42px;
+    font-weight: 700;
+    color: #222;
+}
+
+.amount-label{
+    color: #7a7a7a;
 }
 
 .section{
     border: 1px solid #ccc;
+    border-radius: 18px;
+    overflow: hidden;
     margin-bottom: 20px;
 }
 
-.section h3{
+.section-title{
     background: #082c6c;
     color: white;
     padding: 12px;
 }
 
-.row{
+.detail-item,
+.payment-item{
     display: flex;
     justify-content: space-between;
-    padding: 12px 10px;
+    padding: 14px 10px;
 }
 
-.label{
+.detail-label,
+.payment-label{
     color: #7a7a7a;
 }
 
-.value{
+.detail-value,
+.payment-value{
     color: #222;
-    font-weight: bold;
+    font-weight: 600;
 }
 
 .token-box{
     background: #fff4c4;
-    border: 1px solid orange;
+    border: 1px solid #F5B23C;
     text-align: center;
     padding: 25px;
-    border-radius: 10px;
+    border-radius: 18px;
     margin-bottom: 20px;
+}
+
+.token-title{
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.token-value{
+    font-size: 32px;
+    font-weight: 700;
+    color: #222;
 }
 
 .footer{
@@ -102,52 +133,53 @@ body{
     font-size: 14px;
 }
 
+.footer p{
+    line-height: 1.6;
+}
+
 @media (max-width: 768px) {
 
-.receipt{
-    width: 100%;
-    padding: 20px
-}
+    .receipt{
+        width: 100%;
+        padding: 20px;
+    }
 
-.header{
-    flex-direction: column;
-    text-align: center;
-    gap: 20px;
-}
+    .header{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
 
-.title{
-    text-align: center;
-}
+    .title{
+        text-align: center;
+    }
 
-.info-box{
-    flex-direction: column;
-    gap: 20px;
-}
+    .info-box{
+        flex-direction: column;
+        gap: 20px;
+    }
 
-.row{
-    flex-direction: column;
-    gap: 5px;
-}
+    .detail-item,
+    .payment-item{
+        flex-direction: column;
+        gap: 5px;
+    }
 
-.row span:last-child{
-    font-weight: bold;
-}
+    .amount-value{
+        font-size: 32px;
+    }
 
-.amount-box h2{
-    font-size: 32px;
-}
+    .token-value{
+        font-size: 24px;
+        word-break: break-word;
+    }
 
-.token-box h2{
-    font-size: 24px;
-    word-break: break-word;
-}
+    .header img{
+        width: 150px;
+    }
 
-.header img{
-    width: 150px;
-}
-
-.footer{
-    font-size: 12px;
-    padding: 15px;
-}
+    .footer{
+        font-size: 12px;
+        padding: 15px;
+    }
 }
